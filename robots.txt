@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.aleksandrarzeszutko.pl/sitemap.xml
